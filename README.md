@@ -30,4 +30,4 @@ I enjoy turning complex requirements into production software, guiding engineeri
 ## Education
 
 - **Post Graduate Diploma in Advanced Computing (PG-DAC)** · 2019
-- **Bachelor of Engineering in Electronics** · PVPIT Budhgaon, Sagli · 2016
+- **Bachelor of Engineering in Electronics** · PVPIT Budhgaon, Sangli · 2016
